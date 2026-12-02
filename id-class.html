@@ -1,76 +1,44 @@
 <!doctype html>
-<!-- English: Declares HTML5 document type. / Russian: Объявляет тип документа HTML5. -->
-<html lang="en">
-  <!-- English: Sets the document language to English. / Russian: Устанавливает английский язык документа. -->
+<html>
   <head>
-    <!-- English: Specifies the character encoding. / Russian: Указывает кодировку символов. -->
-    <meta charset="UTF-8" />
-    <!-- English: Makes the page responsive on screens of different sizes. / Russian: Делает страницу адаптивной для экранов разных размеров. -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- English: Defines the text shown in the browser tab. / Russian: Задаёт текст во вкладке браузера. -->
-    <title>Id-atribute</title>
-    <!-- English: Internal CSS styles this page. / Russian: Внутренний CSS стилизует эту страницу. -->
+    <title>ID va Class attribute</title>
+    <!-- Internal(ichki) CSS -->
     <style>
-        /* English: Applies styles to the whole page body. / Russian: Применяет стили ко всему содержимому body. */
-        body {
-        /* English: Sets the page background color to grey. / Russian: Устанавливает серый цвет фона страницы. */
-        background-color: grey;
-        }
-      /* English: The commented code below was an element selector example. / Russian: Закомментированный код ниже был примером селектора элемента. */
-      /* English: The commented code below was an ID selector example. / Russian: Закомментированный код ниже был примером селектора ID. */
-
-      /* English: Styles all elements with the title class. / Russian: Стилизует все элементы с классом title. */
-      .title {
-        /* English: Sets magenta text color. / Russian: Устанавливает пурпурный цвет текста. */
-        color: rgb(255, 0, 255);
-        /* English: Centers text horizontally. / Russian: Выравнивает текст по центру по горизонтали. */
+      /* Class selector */
+      .lorem {
         text-align: center;
+        color: cadetblue;
       }
-      /* English: Styles all elements with the suxrob class. / Russian: Стилизует все элементы с классом suxrob. */
-      .suxrob {
-        /* English: Sets red text color. / Russian: Устанавливает красный цвет текста. */
-        color: rgb(255, 0, 0);
-        /* English: Sets blue background color. / Russian: Устанавливает синий цвет фона. */
-        background-color: rgb(0, 0, 255);
+      .link {
+        color: darkorange;
       }
-      /* English: Styles all elements with the javohir class. / Russian: Стилизует все элементы с классом javohir. */
-      .javohir {
-        /* English: Sets blue text color. / Russian: Устанавливает синий цвет текста. */
-        color: rgb(38, 0, 255);
-        /* English: Sets red background color. / Russian: Устанавливает красный цвет фона. */
-        background-color: rgb(255, 0, 0);
+      /* ID selector */
+      #title {
+        text-align: center;
+        color: darkcyan;
       }
-      /* English: Styles all elements with the lorem20 class. / Russian: Стилизует все элементы с классом lorem20. */
-      .lorem20 {
-        /* English: Sets green text color. / Russian: Устанавливает зелёный цвет текста. */
-        color: rgb(0, 255, 0);
-        /* English: Sets black background color. / Russian: Устанавливает чёрный цвет фона. */
-        background-color: rgb(0, 0, 0);
+      #suhrob {
+        background-color: yellowgreen;
       }
-
-      /* English: Styles all elements with the file-link class. / Russian: Стилизует все элементы с классом file-link. */
-      .file-link {
-        /* English: Sets black text color. / Russian: Устанавливает чёрный цвет текста. */
-        color: rgb(0, 0, 0);
-        /* English: Sets magenta background color. / Russian: Устанавливает пурпурный цвет фона. */
-        background-color: rgb(255, 0, 255);
+      #javohir {
+        background-color: lightcoral;
       }
+      /* Element selector */
+      /* p {
+        color: blue;
+      } */
     </style>
   </head>
-  <!-- English: Contains all visible page content. / Russian: Содержит всё видимое содержимое страницы. -->
   <body>
-    <!-- English: Heading; title class controls style and title-h2 is its unique ID. / Russian: Заголовок; класс title задаёт стиль, а title-h2 — уникальный ID. -->
-    <h2 class="title" id="title-h2">bugun html da ID va class atributlarini o'rganamiz</h2>
-    <!-- English: Paragraph; suxrob class controls style and suxrob is its unique ID. / Russian: Абзац; класс suxrob задаёт стиль, а suxrob — уникальный ID. -->
-    <p class="suxrob" id="suxrob">bugun darsga suxrob kelmadi</p>
-    <!-- English: Paragraph; javohir class controls style and javohir is its unique ID. / Russian: Абзац; класс javohir задаёт стиль, а javohir — уникальный ID. -->
-    <p class="javohir" id="javohir">bugun darsga javohir kelmadi</p>
-    <!-- English: Link with file-link class and 67fayl ID; href opens 67.html. / Russian: Ссылка с классом file-link и ID 67fayl; href открывает 67.html. -->
-    <a class="file-link" id="67fayl" href="67.html">Bu failga Otish</a>
-    <!-- English: Paragraph; lorem20 class controls style and lorem20 is its unique ID. / Russian: Абзац; класс lorem20 задаёт стиль, а lorem20 — уникальный ID. -->
-    <p class="lorem20" id="lorem20">
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit corporis qui commodi
-      explicabo sapiente voluptate exercitationem doloremque maxime fugit iste.
+    <h2 id="title">Bugun HTML da ID va Class attributelarini o'rganamiz</h2>
+    <p id="suhrob" class="lorem">Bugun darsga Suhrob keldi</p>
+    <p id="javohir" class="lorem">Bugun darsga Javohir keldi</p>
+    <a href="./67.html" id="lists" class="link"
+      >Ro'yxatlar sahifasiga o'tish</a
+    >
+    <p class="lorem">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis
+      inventore voluptates architecto.
     </p>
   </body>
 </html>
